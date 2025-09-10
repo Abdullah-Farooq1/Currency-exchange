@@ -1,0 +1,5 @@
+{
+  "name": "Currency Exchange Rates",
+  "description": "A modern and intuitive web application to check the latest currency exchange rates and view historical data with interactive charts.",
+  "requestFramePermissions": []
+}
